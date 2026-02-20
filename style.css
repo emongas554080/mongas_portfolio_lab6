@@ -1,0 +1,25 @@
+body {
+    scroll-behavior: smooth;
+}
+
+.hero {
+    background: linear-gradient(135deg, #8F00FF, #b14cff);
+    color: white;
+    padding: 120px 0 80px;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.profile-img {
+    max-width: 350px;
+}
+
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
